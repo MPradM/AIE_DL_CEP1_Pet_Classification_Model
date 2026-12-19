@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments & Conda
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+*.egg-info/
+dist/
+build/
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Raw & large processed datasets (keep train/test cats & dogs local)
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.npy
+!data/processed/.gitkeep
+
+# Large model checkpoints & weights
+model/*.keras
+model/*.h5
+model/*.pb
+model/*.pkl
+model/*.joblib
+model/*.pt
+model/*.pth
+!model/.gitkeep
+
+# Logs & temporary run artifacts
+logs/
+*.log
+*.tfevents.*
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
